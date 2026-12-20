@@ -1,0 +1,59 @@
+# Unreal Engine generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+IncrementalCook/
+
+# Unreal Engine generated project files
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+.vs/
+.vscode/
+.idea/
+.vsconfig
+
+# Unreal Engine binaries / artifacts
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+*.obj
+
+# Engine/plugin intermediate files
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Content hot reload / temp
+*.umap.upgrade
+*.uasset.upgrade
+*.tmp
+*.log
+*.bak
+
+# Visual Studio / Rider / VS Code user settings
+*.user
+*.userprefs
+*.DotSettings.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash reports
+CrashReportClient/

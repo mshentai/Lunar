@@ -1,0 +1,31 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    // ============ MCP（仅 Lunar 项目） ============
+    // 使用项目内的 UEEditorMCP 插件与 Python venv；需先启动本项目的 Unreal Editor（监听 127.0.0.1:55558）
+    "mcp": {
+        "ue-editor-mcp": {
+            "type": "local",
+            "command": [
+                "D:/Projects/Unreal/Lunar/Plugins/UEEditorMCP/Python/.venv/Scripts/python.exe",
+                "-m",
+                "ue_editor_mcp.server_unified"
+            ],
+            "environment": {
+                "PYTHONPATH": "D:/Projects/Unreal/Lunar/Plugins/UEEditorMCP/Python"
+            },
+            "enabled": true
+        },
+        "ue-editor-mcp-logs": {
+            "type": "local",
+            "command": [
+                "D:/Projects/Unreal/Lunar/Plugins/UEEditorMCP/Python/.venv/Scripts/python.exe",
+                "-m",
+                "ue_editor_mcp.server_unreal_logs"
+            ],
+            "environment": {
+                "PYTHONPATH": "D:/Projects/Unreal/Lunar/Plugins/UEEditorMCP/Python"
+            },
+            "enabled": true
+        }
+    }
+}

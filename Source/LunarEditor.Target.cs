@@ -5,7 +5,7 @@ using System.Collections.Generic;
 
 public class LunarEditorTarget : TargetRules
 {
-	public LunarEditorTarget( TargetInfo Target) : base(Target)
+	public LunarEditorTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Editor;
 		DefaultBuildSettings = BuildSettingsVersion.V6;
